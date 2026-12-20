@@ -1,6 +1,14 @@
 # SKAWR plugin for Claude
 
-SKAWR is smart search, recommendations and SkawrBot for stores on Salla, Shopify and Zid. This plugin connects Claude to your SKAWR account so you can ask about your own store in English or Arabic: how search is performing, which searches find nothing, how healthy the catalogue is, what shoppers ask SkawrBot, and how close you are to your plan's limits.
+SKAWR is a growth system for online stores on Salla, Zid and Shopify: one connected system of products, not four tools that never talk.
+
+- **SKAWR Search**: search that understands Arabic and English, fixes typos and puts the closest match in stock first.
+- **Storefront guidance**: SkawrBar for offers and new collections, the search widget and short surveys.
+- **SkawrBot**: answers shoppers' shipping, returns and product questions from the store's own FAQ and catalogue.
+- **SKAWR Analytics**: funnels, retention and revenue by tool, so the merchant sees what drives sales.
+- **CRO by our team**: project-based conversion work on the store, using the same data.
+
+Each product feeds the others: every search that found nothing and every question SkawrBot missed lands in one list, with a fix. This plugin brings that system into Claude, so a merchant can ask about their store in Arabic or English and act on the answer.
 
 It bundles the SKAWR connector and five skills:
 

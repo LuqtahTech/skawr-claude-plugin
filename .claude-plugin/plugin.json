@@ -2,7 +2,7 @@
   "name": "skawr",
   "displayName": "SKAWR",
   "version": "1.0.0",
-  "description": "Ask about your SKAWR store's search, catalogue, analytics and SkawrBot in English or Arabic, and fix failed searches with changes you approve in the SKAWR dashboard.",
+  "description": "SKAWR, the growth system for Salla, Zid and Shopify stores, in Claude: ask about your store's search, SkawrBot, catalogue and sales in Arabic or English, and set up fixes and promotions you approve in the SKAWR dashboard.",
   "author": {
     "name": "SKAWR",
     "email": "support@skawr.com",
