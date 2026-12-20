@@ -43,7 +43,7 @@ The connector can propose a small set of storefront changes: search rules, Skawr
 - Privacy policy: https://skawr.com/privacy
 - Terms: https://skawr.com/terms
 - Documentation: https://skawr.com/search/ai-assistants
-- Support: support@skawr.com or https://skawr.com/contact
+- Support: https://skawr.com/support or support@skawr.com
 
 ## License
 
