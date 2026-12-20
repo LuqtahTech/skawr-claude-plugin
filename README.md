@@ -2,11 +2,13 @@
 
 SKAWR is smart search, recommendations and SkawrBot for stores on Salla, Shopify and Zid. This plugin connects Claude to your SKAWR account so you can ask about your own store in English or Arabic: how search is performing, which searches find nothing, how healthy the catalogue is, what shoppers ask SkawrBot, and how close you are to your plan's limits.
 
-It bundles the SKAWR connector and three skills:
+It bundles the SKAWR connector and five skills:
 
 - **store-report**: a short weekly report on search, catalogue, sales from search and plan usage, with the few actions worth taking.
 - **fix-failed-searches**: finds searches that returned nothing or were abandoned, checks the catalogue for what the shopper meant, and proposes synonyms, redirects or pinned products.
 - **tune-skawrbot**: reads recent SkawrBot conversations, finds questions it could not answer, and proposes FAQ answers, a greeting or suggested questions.
+- **fix-catalogue**: checks for products missing from search or showing badly, explains why, and proposes a resync when the last sync did not finish.
+- **plan-a-promotion**: plans a sale or season and sets it up with a scheduled SkawrBar, products shown first for the searches that matter, and recommendation rows.
 
 ## Install
 
@@ -26,7 +28,7 @@ The plugin declares one remote MCP server, `https://mcp.skawr.com/mcp`, run by S
 
 ## Changes always wait for your approval
 
-The connector can propose a small set of storefront changes: search rules, SkawrBars, SkawrBot answers, sold-out and recommendation settings, notifications and a catalogue resync. No change applies from Claude. Each one returns a preview and a link, and it applies only after an owner or admin approves it in the SKAWR dashboard. An applied change can be undone within 24 hours. Plan, team and API key changes are owner-only and also need a fresh sign-in. The connector never shows an API key or handles payment details.
+The connector can propose a small set of storefront changes: search rules, SkawrBars (scheduled or not), SkawrBot answers, sold-out and recommendation settings, notifications and a catalogue resync. No change applies from Claude. Each one returns a preview and a link, and it applies only after an owner or admin approves it in the SKAWR dashboard. An applied change can be undone within 24 hours. Plan, team and API key changes are owner-only and also need a fresh sign-in. The connector never shows an API key or handles payment details.
 
 ## Privacy and support
 
