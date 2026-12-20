@@ -1,0 +1,14 @@
+{
+  "name": "skawr",
+  "owner": {
+    "name": "SKAWR",
+    "email": "support@skawr.com"
+  },
+  "plugins": [
+    {
+      "name": "skawr",
+      "source": "./"
+    }
+  ],
+  "description": "SKAWR's plugin for Claude: your store's search, catalogue, analytics and SkawrBot."
+}

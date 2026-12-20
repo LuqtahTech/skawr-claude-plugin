@@ -1,0 +1,24 @@
+{
+  "name": "skawr",
+  "displayName": "SKAWR",
+  "version": "1.0.0",
+  "description": "Ask about your SKAWR store's search, catalogue, analytics and SkawrBot in English or Arabic, and fix failed searches with changes you approve in the SKAWR dashboard.",
+  "author": {
+    "name": "SKAWR",
+    "email": "support@skawr.com",
+    "url": "https://skawr.com"
+  },
+  "homepage": "https://skawr.com/search/ai-assistants",
+  "repository": "https://github.com/LuqtahTech/skawr-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "search",
+    "salla",
+    "shopify",
+    "zid",
+    "analytics",
+    "arabic"
+  ],
+  "privacyPolicyUrl": "https://skawr.com/privacy"
+}
