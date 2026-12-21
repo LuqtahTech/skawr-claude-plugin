@@ -20,7 +20,7 @@ It bundles the SKAWR connector and five skills:
 
 ## Install
 
-Add SKAWR from the Claude directory: https://claude.ai/customize/plugins/id/1034dcfb-2063-4bdf-9e18-0dc739a03810%40anthropic-plugin-directory. In Claude Code you can also run:
+Add SKAWR from the Claude directory on claude.ai. In Claude Code you can also run:
 
 ```
 /plugin install skawr --marketplace LuqtahTech/skawr-claude-plugin

@@ -1,7 +1,7 @@
 {
   "name": "skawr",
   "displayName": "SKAWR",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "SKAWR, the growth system for Salla, Zid and Shopify stores, in Claude: ask about your store's search, SkawrBot, catalogue and sales in Arabic or English. Its tools can also publish storefront changes, delete rules, bars, keys or the account, email team invites, change the plan, and change team and API key access, each only after an owner or admin approves it in the SKAWR dashboard.",
   "author": {
     "name": "SKAWR",
